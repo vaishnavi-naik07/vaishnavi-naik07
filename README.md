@@ -71,20 +71,6 @@ I'm an **Information Technology Engineering student** (third year, CGPA **8.47/1
 
 ---
 
-## GitHub Activity
-
-<!-- STATS IMAGES: replace a "src" URL if you host your own instance -->
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=vaishnavi-naik07&show_icons=true&hide_rank=true&hide_border=true&bg_color=141E30&title_color=DDB66F&icon_color=E6C27E&text_color=C2C8D2" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaishnavi-naik07&layout=compact&hide_border=true&bg_color=141E30&title_color=DDB66F&text_color=C2C8D2" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaishnavi-naik07&hide_border=true&background=141E30&ring=DDB66F&fire=DDB66F&currStreakLabel=DDB66F&sideLabels=E6C27E&currStreakNum=F5F1E9&sideNums=F5F1E9&dates=929CAC" alt="GitHub streak" />
-</p>
-
----
-
 ## Contact Me
 
 For collaboration, queries, or opportunities, feel free to reach out:
