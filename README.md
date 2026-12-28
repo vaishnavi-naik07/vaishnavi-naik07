@@ -1,6 +1,6 @@
 <!-- HEADER BANNER: change "text", "desc" or "color" in the URL to customise -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F2A5F,100:1D4ED8&height=220&section=header&text=Vaishnavi%20Naik&fontSize=52&fontColor=F8FAFC&fontAlignY=36&desc=Building%20real-world%20applications%2C%20one%20problem%20at%20a%20time&descSize=17&descAlignY=58&animation=fadeIn" alt="Vaishnavi Naik" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F2A5F,100:1D4ED8&height=220&section=header&text=Vaishnavi%20Naik&fontSize=52&fontColor=F8FAFC&fontAlignY=36&desc=Building%20real-world%20applications%2C%20one%20problem%20at%20a%20time&descSize=17&descAlignY=58&animation=fadeIn" alt="Vaishnavi Sunil Naik" />
 </p>
 
 <!-- TYPING ANIMATION: separate the lines with ; -->
@@ -18,7 +18,7 @@
 
 ---
 
-## About Me
+## Professional Summary
 
 I'm an **Information Technology Engineering student** (third year, CGPA **8.47/10**) who enjoys turning real problems into working software.
 
@@ -67,47 +67,6 @@ I'm an **Information Technology Engineering student** (third year, CGPA **8.47/1
 
 ---
 
-## Featured Projects
-
-<!-- PROJECT LINKS: each link below searches your repositories.
-     Replace it with the direct repository URL. -->
-
-### 🎓 UpSkillR · Learning Management System
-
-A full-stack MERN platform with separate **Learner, Instructor and Admin** portals, designed to support 1,000+ users.
-
-- Authentication and role-based access
-- Course management, assessments and weekly contests
-
-![MongoDB](https://img.shields.io/badge/MongoDB-1E3A8A?style=flat-square)
-![Express](https://img.shields.io/badge/Express-1E3A8A?style=flat-square)
-![React](https://img.shields.io/badge/React-1E3A8A?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-1E3A8A?style=flat-square)
-
-**[View Repository →](https://github.com/vaishnavi-naik07?tab=repositories&q=UpSkillR)**
-
-### 💬 RizzChat · Real-Time Chat Application
-
-Instant, interactive messaging powered by WebSocket communication.
-
-![React](https://img.shields.io/badge/React-1E3A8A?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-1E3A8A?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-1E3A8A?style=flat-square)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-1E3A8A?style=flat-square)
-
-**[View Repository →](https://github.com/vaishnavi-naik07?tab=repositories&q=Rizz)**
-
-### 📄 ATS Matcher · Resume & Job Description Analyzer
-
-An ATS (Applicant Tracking System) matcher that evaluates resume compatibility against job descriptions and highlights skill gaps.
-
-![Python](https://img.shields.io/badge/Python-1E3A8A?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-1E3A8A?style=flat-square)
-
-**[View Repository →](https://github.com/vaishnavi-naik07?tab=repositories&q=ATS)**
-
----
-
 ## GitHub Activity
 
 <!-- STATS IMAGES: replace a "src" URL if you host your own instance -->
@@ -119,6 +78,15 @@ An ATS (Applicant Tracking System) matcher that evaluates resume compatibility a
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=vaishnavi-naik07&hide_border=true&background=0B1120&ring=F2C14E&fire=F2C14E&currStreakLabel=F2C14E&sideLabels=60A5FA&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub streak" />
 </p>
+
+---
+
+## Contact Me
+
+For collaboration, queries, or opportunities, feel free to reach out:
+
+- **Email:** [stdmx125vaishnavin@gmail.com](mailto:stdmx125vaishnavin@gmail.com)
+- **LinkedIn:** [Vaishnavi Naik](https://www.linkedin.com/in/vaishnavi-naik23/)
 
 ---
 
