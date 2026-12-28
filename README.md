@@ -16,6 +16,10 @@
   <a href="https://github.com/vaishnavi-naik07"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F2C14E" alt="GitHub" /></a>
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vaishnavi-naik07&label=Profile%20Views&color=0F2A5F&style=flat-square" alt="Profile views" />
+</p>
+
 ---
 
 ## Professional Summary
