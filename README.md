@@ -1,23 +1,23 @@
 <!-- HEADER BANNER: change "text", "desc" or "color" in the URL to customise -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F2A5F,100:1D4ED8&height=220&section=header&text=Vaishnavi%20Naik&fontSize=52&fontColor=F8FAFC&fontAlignY=36&desc=Building%20real-world%20applications%2C%20one%20problem%20at%20a%20time&descSize=17&descAlignY=58&animation=fadeIn" alt="Vaishnavi Sunil Naik" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1422,50:141E30,100:76521F&height=220&section=header&text=Vaishnavi%20Naik&fontSize=52&fontColor=F5F1E9&fontAlignY=36&desc=Building%20real-world%20applications%2C%20one%20problem%20at%20a%20time&descSize=17&descAlignY=58&animation=fadeIn" alt="Vaishnavi Sunil Naik" />
 </p>
 
 <!-- TYPING ANIMATION: separate the lines with ; -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=F2C14E&center=true&vCenter=true&width=480&lines=Full+Stack+Developer;IT+Engineering+Student;AI%2FML+Enthusiast" alt="Full Stack Developer, IT Engineering Student, AI-ML Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=DDB66F&center=true&vCenter=true&width=480&lines=Full+Stack+Developer;IT+Engineering+Student;AI%2FML+Enthusiast" alt="Full Stack Developer, IT Engineering Student, AI-ML Enthusiast" />
 </p>
 
 <!-- SOCIAL LINKS -->
 <p align="center">
-  <a href="https://vaishnavi-portfolio-five-murex.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=F2C14E" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/vaishnavi-naik23/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=F2C14E" alt="LinkedIn" /></a>
-  <a href="mailto:naik.vaishnavi2302@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=F2C14E" alt="Email" /></a>
-  <a href="https://github.com/vaishnavi-naik07"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F2C14E" alt="GitHub" /></a>
+  <a href="https://vaishnavi-portfolio-five-murex.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-141E30?style=for-the-badge&logo=vercel&logoColor=DDB66F" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/vaishnavi-naik23/"><img src="https://img.shields.io/badge/LinkedIn-141E30?style=for-the-badge&logo=linkedin&logoColor=DDB66F" alt="LinkedIn" /></a>
+  <a href="mailto:naik.vaishnavi2302@gmail.com"><img src="https://img.shields.io/badge/Email-141E30?style=for-the-badge&logo=gmail&logoColor=DDB66F" alt="Email" /></a>
+  <a href="https://github.com/vaishnavi-naik07"><img src="https://img.shields.io/badge/GitHub-141E30?style=for-the-badge&logo=github&logoColor=DDB66F" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vaishnavi-naik07&label=Profile%20Views&color=0F2A5F&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vaishnavi-naik07&label=Profile%20Views&color=A87932&style=flat-square" alt="Profile views" />
 </p>
 
 ---
@@ -75,12 +75,12 @@ I'm an **Information Technology Engineering student** (third year, CGPA **8.47/1
 
 <!-- STATS IMAGES: replace a "src" URL if you host your own instance -->
 <p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=vaishnavi-naik07&show_icons=true&hide_rank=true&hide_border=true&bg_color=0B1120&title_color=F2C14E&icon_color=60A5FA&text_color=CBD5E1" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaishnavi-naik07&layout=compact&hide_border=true&bg_color=0B1120&title_color=F2C14E&text_color=CBD5E1" alt="Top languages" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=vaishnavi-naik07&show_icons=true&hide_rank=true&hide_border=true&bg_color=141E30&title_color=DDB66F&icon_color=E6C27E&text_color=C2C8D2" alt="GitHub stats" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaishnavi-naik07&layout=compact&hide_border=true&bg_color=141E30&title_color=DDB66F&text_color=C2C8D2" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vaishnavi-naik07&hide_border=true&background=0B1120&ring=F2C14E&fire=F2C14E&currStreakLabel=F2C14E&sideLabels=60A5FA&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=vaishnavi-naik07&hide_border=true&background=141E30&ring=DDB66F&fire=DDB66F&currStreakLabel=DDB66F&sideLabels=E6C27E&currStreakNum=F5F1E9&sideNums=F5F1E9&dates=929CAC" alt="GitHub streak" />
 </p>
 
 ---
@@ -101,5 +101,5 @@ For collaboration, queries, or opportunities, feel free to reach out:
 
 <!-- CLOSING BANNER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F2A5F,100:1D4ED8&height=120&section=footer" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1422,50:141E30,100:76521F&height=120&section=footer" alt="" />
 </p>
